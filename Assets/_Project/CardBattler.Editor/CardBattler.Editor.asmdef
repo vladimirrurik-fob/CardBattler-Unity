@@ -1,0 +1,11 @@
+{
+  "name": "CardBattler.Editor",
+  "rootNamespace": "CardBattler.Editor",
+  "references": [ "CardBattler.Core", "CardBattler.Application", "CardBattler.Presentation", "VContainer" ],
+  "includePlatforms": [ "Editor" ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "autoReferenced": true,
+  "overrideReferences": false,
+  "noEngineReferences": false
+}

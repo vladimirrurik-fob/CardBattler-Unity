@@ -1,0 +1,12 @@
+{
+  "name": "CardBattler.Presentation",
+  "rootNamespace": "CardBattler.Presentation",
+  "references": [ "CardBattler.Core", "CardBattler.Application", "VContainer", "DOTween", "DOTween.Modules" ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "autoReferenced": true,
+  "overrideReferences": false,
+  "noEngineReferences": false,
+  "defineConstraints": []
+}

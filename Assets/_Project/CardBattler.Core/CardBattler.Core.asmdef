@@ -1,0 +1,11 @@
+{
+  "name": "CardBattler.Core",
+  "rootNamespace": "CardBattler.Core",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "autoReferenced": false,
+  "overrideReferences": false,
+  "noEngineReferences": true
+}
